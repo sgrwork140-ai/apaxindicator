@@ -1,0 +1,147 @@
+/* apex.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#000;
+  color:#fff;
+}
+
+/* Smooth Animation */
+a,
+button{
+  transition:0.3s ease;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar{
+  width:8px;
+}
+
+::-webkit-scrollbar-track{
+  background:#09090b;
+}
+
+::-webkit-scrollbar-thumb{
+  background:#7e22ce;
+  border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+  background:#9333ea;
+}
+
+/* Glow Effect */
+.glow{
+  box-shadow:
+    0 0 15px rgba(168,85,247,.4),
+    0 0 35px rgba(168,85,247,.25),
+    0 0 60px rgba(168,85,247,.15);
+}
+
+/* Navbar Blur */
+nav{
+  backdrop-filter:blur(12px);
+}
+
+/* Hero Image Animation */
+img{
+  transition:0.5s ease;
+}
+
+img:hover{
+  transform:scale(1.02);
+}
+
+/* Card Hover */
+.hover-card{
+  transition:0.35s ease;
+}
+
+.hover-card:hover{
+  transform:translateY(-10px);
+  border-color:#a855f7;
+  box-shadow:0 0 25px rgba(168,85,247,.15);
+}
+
+/* Input Fields */
+input,
+textarea{
+  transition:0.3s ease;
+}
+
+input:focus,
+textarea:focus{
+  border-color:#a855f7 !important;
+  box-shadow:0 0 0 3px rgba(168,85,247,.15);
+}
+
+/* WhatsApp Floating Button */
+.whatsapp-float{
+  animation:float 2s ease-in-out infinite;
+}
+
+@keyframes float{
+  0%{
+    transform:translateY(0px);
+  }
+  50%{
+    transform:translateY(-6px);
+  }
+  100%{
+    transform:translateY(0px);
+  }
+}
+
+/* Section Spacing Mobile */
+@media(max-width:768px){
+
+  h1{
+    font-size:28px !important;
+  }
+
+  h2{
+    font-size:38px !important;
+    line-height:1.2;
+  }
+
+  p{
+    font-size:14px;
+  }
+
+}
+
+/* Purple Gradient Text */
+.gradient-text{
+  background:linear-gradient(to right,#a855f7,#06b6d4);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+/* Button Hover */
+.btn-purple{
+  background:#9333ea;
+}
+
+.btn-purple:hover{
+  background:#7e22ce;
+  transform:translateY(-2px);
+}
+
+/* Border Glow */
+.border-glow{
+  border:1px solid rgba(168,85,247,.3);
+  box-shadow:0 0 20px rgba(168,85,247,.08);
+}
+
+/* Footer */
+footer{
+  letter-spacing:.5px;
+}

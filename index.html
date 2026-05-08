@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>APAX Indicator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="apex.css">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      overflow-x: hidden;
+    }
+
+    .glow {
+      box-shadow: 0 0 30px rgba(168, 85, 247, 0.35);
+    }
+  </style>
+</head>
+
+<body class="bg-black text-white font-sans">
+
+  <!-- NAVBAR -->
+  <nav class="sticky top-0 z-50 border-b border-purple-900 bg-black/90 backdrop-blur">
+    
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 lg:px-12">
+
+      <!-- Logo -->
+      <div class="flex items-center gap-3">
+
+        <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-purple-500 to-cyan-400 glow">
+          <span class="text-2xl font-black text-white">A</span>
+        </div>
+
+        <div>
+          <h1 class="text-lg font-black tracking-wide text-purple-500 sm:text-2xl">
+            APAXINDICATOR
+          </h1>
+
+          <p class="hidden text-xs text-gray-400 sm:block">
+            Custom TradingView Indicator Development
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Desktop Menu -->
+      <div class="hidden gap-8 text-sm font-medium md:flex">
+        <a href="#home" class="hover:text-purple-400">Home</a>
+        <a href="#services" class="hover:text-purple-400">Services</a>
+        <a href="#projects" class="hover:text-purple-400">Projects</a>
+        <a href="#pricing" class="hover:text-purple-400">Pricing</a>
+        <a href="#contact" class="hover:text-purple-400">Contact</a>
+      </div>
+
+      <!-- CTA -->
+      <a
+        href="https://wa.me/919725713140"
+        target="_blank"
+        class="rounded-xl bg-purple-600 px-3 py-2 text-xs font-semibold transition hover:bg-purple-700 sm:px-5 sm:text-sm lg:text-base"
+      >
+        Request Indicator
+      </a>
+
+    </div>
+
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="mx-auto grid max-w-7xl items-center gap-14 px-4 py-16 lg:grid-cols-2 lg:px-12">
+
+    <!-- Left -->
+    <div>
+
+      <div class="inline-flex items-center rounded-full border border-purple-700 bg-purple-900/20 px-4 py-2 text-xs text-purple-300 sm:text-sm">
+        PROFESSIONAL TRADINGVIEW DEVELOPMENT
+      </div>
+
+      <h2 class="mt-6 text-4xl font-black leading-tight sm:text-5xl lg:text-7xl">
+        We Build
+        <span class="block text-purple-500">
+          Custom TradingView Indicators
+        </span>
+      </h2>
+
+      <p class="mt-6 max-w-2xl text-base leading-relaxed text-gray-300 sm:text-lg lg:text-xl">
+        Turn your trading strategy into a powerful TradingView indicator.
+        We build custom indicators, dashboards, alerts and automated systems
+        based on your exact trading style.
+      </p>
+
+      <!-- Buttons -->
+      <div class="mt-8 flex flex-col gap-4 sm:flex-row">
+
+        <a
+          href="https://wa.me/919725713140?text=Hello%20I%20want%20a%20custom%20TradingView%20indicator"
+          target="_blank"
+          class="rounded-2xl bg-purple-600 px-6 py-4 text-center text-sm font-bold transition hover:bg-purple-700 sm:text-lg"
+        >
+          Request Custom Project
+        </a>
+
+        <a
+          href="https://wa.me/919725713140?text=Hello%20I%20want%20a%20free%20consultation"
+          target="_blank"
+          class="rounded-2xl border border-purple-700 px-6 py-4 text-center text-sm font-semibold transition hover:bg-purple-900/20 sm:text-lg"
+        >
+          Book Free Consultation
+        </a>
+
+      </div>
+
+      <!-- Stats -->
+      <div class="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-4">
+
+        <div class="rounded-3xl border border-purple-900 bg-zinc-950 p-5">
+          <h3 class="text-2xl font-black text-purple-400 sm:text-3xl">250+</h3>
+          <p class="mt-2 text-xs text-gray-400 sm:text-sm">
+            Projects Completed
+          </p>
+        </div>
+
+        <div class="rounded-3xl border border-purple-900 bg-zinc-950 p-5">
+          <h3 class="text-2xl font-black text-purple-400 sm:text-3xl">100%</h3>
+          <p class="mt-2 text-xs text-gray-400 sm:text-sm">
+            Custom Solutions
+          </p>
+        </div>
+
+        <div class="rounded-3xl border border-purple-900 bg-zinc-950 p-5">
+          <h3 class="text-2xl font-black text-purple-400 sm:text-3xl">Fast</h3>
+          <p class="mt-2 text-xs text-gray-400 sm:text-sm">
+            Delivery Time
+          </p>
+        </div>
+
+        <div class="rounded-3xl border border-purple-900 bg-zinc-950 p-5">
+          <h3 class="text-2xl font-black text-purple-400 sm:text-3xl">24/7</h3>
+          <p class="mt-2 text-xs text-gray-400 sm:text-sm">
+            Client Support
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Right -->
+    <div class="rounded-[32px] border border-purple-900 bg-zinc-950 p-4 shadow-2xl shadow-purple-900/20">
+
+      <img
+        src="https://images.unsplash.com/photo-1642790106117-e829e14a795f?q=80&w=1400&auto=format&fit=crop"
+        alt="Trading Chart"
+        class="rounded-[24px] object-cover"
+      />
+
+    </div>
+
+  </section>
+
+</body>
+</html>
